@@ -1,0 +1,55 @@
+<svg width="1024" height="500" viewBox="0 0 1024 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1024" height="500" fill="#2B1E18"/>
+  <rect x="36" y="36" width="952" height="428" rx="32" fill="url(#bgGlow)"/>
+  <circle cx="150" cy="104" r="72" fill="#4B2F23" fill-opacity="0.48"/>
+  <circle cx="910" cy="392" r="84" fill="#4B2F23" fill-opacity="0.42"/>
+  <rect x="74" y="82" width="500" height="336" rx="28" fill="#3D2415"/>
+  <rect x="110" y="114" width="184" height="42" rx="21" fill="#F0B172"/>
+  <text x="202" y="141" text-anchor="middle" fill="#3D2415" font-family="Arial, sans-serif" font-size="22" font-weight="700">Coffee Craft</text>
+  <text x="110" y="212" fill="#FFF5EE" font-family="Arial, sans-serif" font-size="58" font-weight="800">把每一杯練成</text>
+  <text x="110" y="276" fill="#FFF5EE" font-family="Arial, sans-serif" font-size="58" font-weight="800">自己的拿手杯</text>
+  <text x="110" y="324" fill="#D8B9A4" font-family="Arial, sans-serif" font-size="24" font-weight="400">食譜教學、沖煮日記、社群分享，一杯一杯慢慢學會。</text>
+  <rect x="110" y="354" width="112" height="38" rx="19" fill="#4F3328" stroke="#6A4A3A"/>
+  <rect x="236" y="354" width="120" height="38" rx="19" fill="#4F3328" stroke="#6A4A3A"/>
+  <rect x="370" y="354" width="128" height="38" rx="19" fill="#4F3328" stroke="#6A4A3A"/>
+  <text x="166" y="378" text-anchor="middle" fill="#F6E2D2" font-family="Arial, sans-serif" font-size="18" font-weight="700">食譜庫</text>
+  <text x="296" y="378" text-anchor="middle" fill="#F6E2D2" font-family="Arial, sans-serif" font-size="18" font-weight="700">日記追蹤</text>
+  <text x="434" y="378" text-anchor="middle" fill="#F6E2D2" font-family="Arial, sans-serif" font-size="18" font-weight="700">咖啡社群</text>
+
+  <g transform="translate(618 74)">
+    <rect x="0" y="0" width="324" height="352" rx="34" fill="#FFF8F3"/>
+    <rect x="22" y="22" width="280" height="118" rx="24" fill="#4B2F23"/>
+    <text x="40" y="54" fill="#E7CDBD" font-family="Arial, sans-serif" font-size="16" font-weight="700">你的咖啡旅程</text>
+    <text x="40" y="98" fill="#FFF5EE" font-family="Arial, sans-serif" font-size="30" font-weight="800">今天不用追進度，</text>
+    <text x="40" y="132" fill="#FFF5EE" font-family="Arial, sans-serif" font-size="30" font-weight="800">挑一杯想喝的就很好。</text>
+
+    <rect x="22" y="156" width="132" height="150" rx="22" fill="#FFF1E7" stroke="#E8D5C7"/>
+    <rect x="170" y="156" width="132" height="150" rx="22" fill="#FFF1E7" stroke="#E8D5C7"/>
+    <rect x="40" y="174" width="92" height="30" rx="15" fill="#F8E9D8"/>
+    <text x="86" y="195" text-anchor="middle" fill="#6A4734" font-family="Arial, sans-serif" font-size="16" font-weight="700">☕ 手沖</text>
+    <text x="40" y="236" fill="#2B1E18" font-family="Arial, sans-serif" font-size="24" font-weight="800">V60 經典手沖</text>
+    <text x="40" y="270" fill="#7A5C4A" font-family="Arial, sans-serif" font-size="16">4 分鐘 ・ 新手</text>
+    <rect x="40" y="286" width="100" height="12" rx="6" fill="#EED6BF"/>
+
+    <text x="188" y="188" fill="#8A4B2F" font-family="Arial, sans-serif" font-size="16" font-weight="700">咖啡社群</text>
+    <text x="188" y="226" fill="#2B1E18" font-family="Arial, sans-serif" font-size="22" font-weight="800">Aeropress 清爽版</text>
+    <text x="188" y="256" fill="#7A5C4A" font-family="Arial, sans-serif" font-size="16">分享者：Chien-Yao</text>
+    <text x="188" y="284" fill="#7A5C4A" font-family="Arial, sans-serif" font-size="16">❤️ 24 ・ 詳情</text>
+
+    <rect x="22" y="322" width="280" height="12" rx="6" fill="#F0DFD2"/>
+    <rect x="22" y="322" width="172" height="12" rx="6" fill="#D4822A"/>
+  </g>
+
+  <g transform="translate(868 58)">
+    <rect x="0" y="0" width="96" height="96" rx="28" fill="#F2E2D4"/>
+    <path d="M48 18C57 18 64 25 64 34C64 44 57 50 48 50C39 50 32 44 32 34C32 25 39 18 48 18Z" fill="#77B0F4"/>
+    <path d="M28 58L48 34L68 58L61 65L48 52L35 65L28 58Z" fill="#77B0F4"/>
+  </g>
+
+  <defs>
+    <linearGradient id="bgGlow" x1="76" y1="62" x2="972" y2="456" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#36231C"/>
+      <stop offset="1" stop-color="#251913"/>
+    </linearGradient>
+  </defs>
+</svg>
