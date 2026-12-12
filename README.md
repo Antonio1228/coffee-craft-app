@@ -12,7 +12,7 @@ Coffee Craft is an Expo React Native app for learning coffee recipes, running gu
 ## Features
 
 - 50+ coffee recipes across pour-over, immersion, espresso, milk drinks, and creative drinks.
-- Step-by-step brew timer with per-step timing, vibration cues, and auto-advance behavior.
+- Guided brew timer with total and per-step elapsed time, pause/resume, and manual step advancement with vibration cues. See the [timer QA checklist](docs/device-qa-flow.md#2a-引導計時器回歸驗收不需要社群帳號).
 - Five-axis tasting scores for aroma, sweetness, acidity, bitterness, and body.
 - Brew journal with parameters, notes, and statistics.
 - Custom recipe CRUD for personal recipes.
